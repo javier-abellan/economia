@@ -64,3 +64,9 @@ a:active {
   margin-bottom: 0 !important;
   padding-bottom: 0 !important;
 }
+
+.callout.callout-style-simple {
+  display: flex !important;
+  align-items: center !important;
+  min-height: unset !important;
+}
