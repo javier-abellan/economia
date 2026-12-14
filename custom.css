@@ -34,3 +34,16 @@ a:focus,
 a:active {
   text-decoration: none;
 }
+
+# Cuadros de definiciones (menos amplitud vertical)
+
+<style>
+.callout.callout-style-simple .callout-body {
+  padding-top: 0.4rem !important;
+  padding-bottom: 0.4rem !important;
+}
+.callout.callout-style-simple .callout-body p {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+</style>
