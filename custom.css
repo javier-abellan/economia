@@ -34,39 +34,3 @@ a:focus,
 a:active {
   text-decoration: none;
 }
-
-/* Cuadros de definiciones (menos amplitud vertical) */
-.callout.callout-style-simple {
-  padding-top: 0.25rem !important;
-  padding-bottom: 0.25rem !important;
-}
-
-/* Oculta la cabecera si no has puesto title */
-.callout.callout-style-simple .callout-header:empty {
-  display: none !important;
-}
-
-.callout.callout-style-simple .callout-header,
-.callout.callout-style-simple .callout-body-container,
-.callout.callout-style-simple .callout-body {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
-}
-
-.callout.callout-style-simple .callout-body > *:first-child {
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-.callout.callout-style-simple .callout-body > *:last-child {
-  margin-bottom: 0 !important;
-  padding-bottom: 0 !important;
-}
-
-.callout.callout-style-simple {
-  display: flex !important;
-  align-items: center !important;
-  min-height: unset !important;
-}
